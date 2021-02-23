@@ -8,4 +8,4 @@ Creating EC2 instance: https://youtu.be/YdOjNL2DnnU
 4. Click Review and launch and then "launch"
 5. Click "Download a Key pair" which is of .pen file format and save it safely.
 6. Using puttygen, convert .pem file to .ppk file and store it safely as this will be used to login to EC2 instance. 
-file:///C:/Users/STSC/Pictures/Screenshots/PhotoSite%20Screenshots/AWS/Putty.png
+![](file:///C:/Users/STSC/Pictures/Screenshots/PhotoSite%20Screenshots/AWS/Putty.png)
