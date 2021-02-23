@@ -1,3 +1,4 @@
+AWS S3 Bucket creation : : https:  youtu.be YdOjNL2DnnU
 1. In AWS Management console, got to S3 under storage services.
 2. Click on "Create bucket".
 3. Deselect "Block all public access" and click on create bucket.
