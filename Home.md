@@ -32,7 +32,7 @@ URL showing Deploying photosite as a docker container: https://github.com/arunam
 
 Screenshots of Photosite Application : https://github.com/arunampalli/PhotoSite/wiki/PhotoSite-Application-Screenshots-from-AWS-EC2
 
-Showing the usage inside the Amazon AWS console: https://github.com/apurvasraj/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk
+Showing the usage inside the Amazon AWS console: https://github.com/arunampalli/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk
 
 **SECTION 3** :
 Project is working successfully
