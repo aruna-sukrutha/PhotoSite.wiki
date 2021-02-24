@@ -12,5 +12,5 @@ AWS S3 Bucket creation : : https:  youtu.be YdOjNL2DnnU
 7. Click on policy generator and then choose "S3 bucket policy", * for principal ,get object,put object, give bucket arn (append /*) and then click on "Add Statement and "Generate Policy".
 ![](file:///C:/Users/STSC/Pictures/Screenshots/Screenshot%20(64).png)
 ![](file:///C:/Users/STSC/Pictures/Screenshots/Screenshot%20(65).png)
-8. Copy json policy generated and paste in bucket policy page.
+8. Copy json policy generated and paste in bucket policy page and save changes.
 ![](file:///C:/Users/STSC/Pictures/Screenshots/Screenshot%20(66).png)
