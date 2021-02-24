@@ -4,10 +4,15 @@ Running PhotoSite Ruby on Rails Application on AWS: https://youtu.be/YdOjNL2DnnU
 3. Then expand SSH->click on Auth and click on browse for private key for authentication and navigate to .ppk file location and choose it and click on open.
 ![Putty](https://user-images.githubusercontent.com/38745074/108973841-af3a9e80-7639-11eb-87a7-87a9466c6d88.png)
 4.Once login is successful give below commands in ec2 instance commandLine:
+
 sudo yum update -y
+
 sudo yum install docker -y
+
 sudo service docker start
+
 sudo docker run -it -p 80:3000 arunasukrutha/photosite:photositeapp1
+
 ![running on ec2](https://user-images.githubusercontent.com/38745074/108973902-c5485f00-7639-11eb-99c0-8a9884ed34ef.png)
 
 5. Then open browser and paste IPV4 public address then you must able to see 'PhotoSite' Users List.
