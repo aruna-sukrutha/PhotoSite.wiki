@@ -1,8 +1,11 @@
 Usage inside the Amazon AWS console: The below graphs show the CPU utilization of the EC2 instance, Disk Reads, Disk Read, Network packets etc.
+
 Screenshot-1:
 ![](file:///C:/Users/STSC/Pictures/Screenshots/Screenshot%20(82).png)
+
 Screenshot-2:
 ![](file:///C:/Users/STSC/Pictures/Screenshots/Screenshot%20(83).png)
+
 Screenshot-3: provides the CPU Utilization of last 3 days
 ![](file:///C:/Users/STSC/Pictures/Screenshots/Screenshot%20(84).png)
 
