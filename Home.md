@@ -17,7 +17,8 @@ Following URLs are created:
 
 https://github.com/arunampalli/PhotoSite/wiki/Section-1:
 
-URL to YouTube Video (that features going over how you created your EC2 configured instance): https://youtu.be/YdOjNL2DnnU
+URL to YouTube Video (that features going over how you created your EC2 configured instance): 
+https://github.com/arunampalli/PhotoSite/wiki/AWS-EC2-instance-launchinghttps://youtu.be/YdOjNL2DnnU
 
 URL showing launch of EC2 instance: https://github.com/arunampalli/PhotoSite/wiki/AWS-EC2-instance-launching
 
