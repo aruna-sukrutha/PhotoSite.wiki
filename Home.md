@@ -1,1 +1,72 @@
-Welcome to the PhotoSite wiki!
+**Section 1: Intro and Purpose**
+PhotoSite project is a MVC (Model-View-Controller design pattern) based photos-sharing website using Ruby on Rails with SQLite3 database. The objective of this project is to get hands on experience in creating a photo-site application in Ruby on Rails, creating and using a Docker Container, deploying Ruby on Rails system into Docker Container and deploying Docker Container to an AWS EC2 instance and store images in S3 bucket. Here's the entire video of the project: https://youtu.be/gJIRsIpsCn8
+
+• Creating PhotoSite Ruby on Rails Application.
+• Create and use Docker container, deploy Ruby on Rails system into this Docker Container. 
+• Deploy the Docker Container to an AWS EC2 instance.
+• Use images stored on AWS S3 bucket in the rails application.
+
+We start the project with creating of three models - User, Photo, Comment. Then migration files setup to create tables in database and to load data to database. Then, we will create a Controller to get the data from the database. Creating controllers will create views. In that, create html.erb file that implement two URLs.
+
+Following URLs are created:
+
+/user/index - displays a list of all users in the database
+
+/photo/index/id – return a web page displaying all of the photos belonging to that user.
+
+https://github.com/apurvasraj/PhotoSite/wiki/Section-1:
+
+URL to YouTube Video (that features going over how you created your EC2 configured instance): https://youtu.be/YdOjNL2DnnU
+
+URL showing launch of EC2 instance: https://github.com/apurvasraj/PhotoSite/wiki/Launching-an-EC2-instance
+
+Creating a Docker Image locally: https://github.com/apurvasraj/PhotoSite/files/5295326/Create.a.Docker.Image.locally.docx 
+Youtube link for docker container creation : https://youtu.be/suCCvnSDsaU
+
+
+
+
+
+
+
+SECTION 2 Demonstration of Application working -successfully deployed via Docker & runs
+URL showing Deploying photosite as a docker container: https://github.com/apurvasraj/PhotoSite/wiki/Deploying-Photo-Site-Application-as-a-Docker-Container
+
+Screenshots of Photosite Application : https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2
+
+Showing the usage inside the Amazon AWS console: https://github.com/apurvasraj/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk
+
+
+
+
+
+
+SECTION 3 :
+Project is working successfully
+
+
+
+
+
+
+
+
+
+SECTION 4: YouTube URL - https://youtu.be/gJIRsIpsCn8
+This Youtube video covers all the below points :
+
+shows setup of EC2 instance with Ruby on Rails using docker.
+
+shows setup of EC2 instance with PhotoSite files on S3 bucket.
+
+shows AWS console where we deploy EC2 instance URL to AWS console where deploy EC2 instance
+
+Browser bringing up PhotoSite's  2 urls now deployed on AWS and working : 
+
+
+
+SECTION 5 and 6: Special ISSUE 1 and Special ISSUE 2
+URL showing solution: https://github.com/apurvasraj/PhotoSite/wiki/Issue-1-and-2-with-Solution
+
+
+THANK YOU
