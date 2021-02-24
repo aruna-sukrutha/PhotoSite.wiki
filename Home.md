@@ -24,7 +24,7 @@ Creating a Docker Image locally: https://github.com/arunampalli/PhotoSite/wiki/D
 Youtube link for docker container creation : https://youtu.be/suCCvnSDsaU
 
 
-**SECTION 2** : Demonstration of Application working - successfully deployed via Docker & runs
+**SECTION 2** : **Demonstration of Application working** - successfully deployed via Docker & runs
 URL showing Deploying photosite as a docker container: https://github.com/arunampalli/PhotoSite/wiki/Deploying-PhotoSite-Application-to-Docker-Hub-as-a-Container
 
 Screenshots of Photosite Application : https://github.com/arunampalli/PhotoSite/wiki/PhotoSite-Application-Screenshots-from-AWS-EC2
@@ -34,7 +34,7 @@ Showing the usage inside the Amazon AWS console: https://github.com/apurvasraj/P
 **SECTION 3** :
 Project is working successfully
 
-**SECTION 4:** YouTube URL - 
+**SECTION 4:** **YouTube URL** - 
 This Youtube video covers all the below points : https://youtu.be/gJIRsIpsCn8
 
 shows setup of EC2 instance with Ruby on Rails using docker.
@@ -42,11 +42,11 @@ shows setup of EC2 instance with PhotoSite files on S3 bucket.
 shows AWS console where we deploy EC2 instance URL to AWS console where deploy EC2 instance
 Browser bringing up PhotoSite's  2 urls now deployed on AWS and working : 
 
-**SECTION 5** : Special ISSUE 1
+**SECTION 5** : **Special ISSUE 1**
 URL showing solution: https://github.com/arunampalli/PhotoSite/wiki/Special-Issue-1
 
-**SECTION 6** : Special ISSUE 2
+**SECTION 6** : **Special ISSUE 2**
 URL showing solution: https://github.com/arunampalli/PhotoSite/wiki/Special-Issue-2
 
 
-THANK YOU
+_**THANK YOU**_
