@@ -3,3 +3,4 @@ Docker Setup:
 2. Create a repository in dockerhub which is of type public.
 3. Install docker desktop (windows) from https://hub.docker.com/editions/community/docker-ce-desktop-windows/
 4. Sign-in to your account. 
+5. Go to Rubymine IDE- PhotoSite project and create Dockerfile, docker-compose.yml file, .env file, .dockerignore file. Please see video for more deetails: https://youtu.be/suCCvnSDsaU
