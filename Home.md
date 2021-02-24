@@ -27,7 +27,7 @@ Youtube link for docker container creation : https://youtu.be/suCCvnSDsaU
 **SECTION 2** : Demonstration of Application working - successfully deployed via Docker & runs
 URL showing Deploying photosite as a docker container: https://github.com/arunampalli/PhotoSite/wiki/Deploying-PhotoSite-Application-to-Docker-Hub-as-a-Container
 
-Screenshots of Photosite Application : https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2
+Screenshots of Photosite Application : https://github.com/arunampalli/PhotoSite/wiki/PhotoSite-Application-Screenshots-from-AWS-EC2
 
 Showing the usage inside the Amazon AWS console: https://github.com/apurvasraj/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk
 
@@ -43,10 +43,10 @@ shows AWS console where we deploy EC2 instance URL to AWS console where deploy E
 Browser bringing up PhotoSite's  2 urls now deployed on AWS and working : 
 
 **SECTION 5** : Special ISSUE 1
-URL showing solution: https://github.com/apurvasraj/PhotoSite/wiki/Issue-1-and-2-with-Solution
+URL showing solution: https://github.com/arunampalli/PhotoSite/wiki/Special-Issue-1
 
-**SECTION 6** : Special ISSUE 1
-URL showing solution: https://github.com/apurvasraj/PhotoSite/wiki/Issue-1-and-2-with-Solution
+**SECTION 6** : Special ISSUE 2
+URL showing solution: https://github.com/arunampalli/PhotoSite/wiki/Special-Issue-2
 
 
 THANK YOU
