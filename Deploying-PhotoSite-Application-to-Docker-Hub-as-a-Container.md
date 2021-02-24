@@ -16,3 +16,8 @@ docker-compose up
 4. We can run and open PhotoSite app from docker desktop as well. 
 
 ![docker](https://user-images.githubusercontent.com/38745074/108974357-3d168980-763a-11eb-800d-23ee61f4631f.png)
+5. Output for docker running is:
+![Screenshot (68)](https://user-images.githubusercontent.com/38745074/108974790-a7c7c500-763a-11eb-85a1-958440395d71.png)
+
+![Screenshot (70)](https://user-images.githubusercontent.com/38745074/108974793-a8605b80-763a-11eb-8ede-55866a3ef802.png)
+
