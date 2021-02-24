@@ -3,7 +3,7 @@ AWS S3 Bucket creation :  https://youtu.be/YdOjNL2DnnU
 2. Click on "Create bucket".
 3. Deselect "Block all public access" and click on create bucket.
 ![Screenshot (60)](https://user-images.githubusercontent.com/38745074/108972936-abf2e300-7638-11eb-804a-a30db190cdae.pn
-4. Click on "Add files" and select images on system to be uploaded.
+4. Click on "Upload"->"Add files" and select images on system to be uploaded.
 ![Screenshot (61)](https://user-images.githubusercontent.com/38745074/108972940-ad241000-7638-11eb-9f84-a6d4035eef19.png)
 5. Go to each object and under object actions click on "Make public"
 ![Screenshot (62)](https://user-images.githubusercontent.com/38745074/108972943-ae553d00-7638-11eb-8fc1-89696e5ff960.png)
