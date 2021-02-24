@@ -1,4 +1,5 @@
 **Section 1: Intro and Purpose**
+
 PhotoSite project is a MVC (Model-View-Controller design pattern) based photos-sharing website using Ruby on Rails with SQLite3 database. The objective of this project is to get hands on experience in creating a photo-site application in Ruby on Rails, creating and using a Docker Container, deploying Ruby on Rails system into Docker Container and deploying Docker Container to an AWS EC2 instance and store images in S3 bucket.
 
 • Creating PhotoSite Ruby on Rails Application.
@@ -24,7 +25,8 @@ Creating a Docker Image locally: https://github.com/arunampalli/PhotoSite/wiki/D
 Youtube link for docker container creation : https://youtu.be/suCCvnSDsaU
 
 
-**SECTION 2** : **Demonstration of Application working** - successfully deployed via Docker & runs
+**SECTION 2** : **Demonstration of Application working**  
+Successfully deployed via Docker & runs
 URL showing Deploying photosite as a docker container: https://github.com/arunampalli/PhotoSite/wiki/Deploying-PhotoSite-Application-to-Docker-Hub-as-a-Container
 
 Screenshots of Photosite Application : https://github.com/arunampalli/PhotoSite/wiki/PhotoSite-Application-Screenshots-from-AWS-EC2
