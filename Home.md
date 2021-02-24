@@ -18,7 +18,7 @@ Following URLs are created:
 https://github.com/arunampalli/PhotoSite/wiki/Section-1:
 
 URL to YouTube Video (that features going over how you created your EC2 configured instance): 
-https://github.com/arunampalli/PhotoSite/wiki/AWS-EC2-instance-launching
+https://github.com/arunampalli/PhotoSite/wiki/Deploying-PhotoSite-Application-to-AWS-using-docker
 
 https://youtu.be/YdOjNL2DnnU
 
