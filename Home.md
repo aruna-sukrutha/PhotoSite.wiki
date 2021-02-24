@@ -14,7 +14,7 @@ Following URLs are created:
 
 /photo/index/id – return a web page displaying all of the photos belonging to that user.
 
-https://github.com/apurvasraj/PhotoSite/wiki/Section-1:
+https://github.com/arunampalli/PhotoSite/wiki/Section-1:
 
 URL to YouTube Video (that features going over how you created your EC2 configured instance): https://youtu.be/YdOjNL2DnnU
 
