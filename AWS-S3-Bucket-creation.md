@@ -14,6 +14,7 @@ AWS S3 Bucket creation :  https://youtu.be/YdOjNL2DnnU
 ![Screenshot (64)](https://user-images.githubusercontent.com/38745074/108972948-af866a00-7638-11eb-84ba-561c3e624d17.png)
 
 ![Screenshot (65)](https://user-images.githubusercontent.com/38745074/108972950-b01f0080-7638-11eb-94ea-62e8224993d3.png)
-
 8. Copy json policy generated and paste in bucket policy page and save changes.
 ![Screenshot (66)](https://user-images.githubusercontent.com/38745074/108972953-b0b79700-7638-11eb-9db2-e3459c2b9541.png)
+
+![Screenshot (91)_LI](https://user-images.githubusercontent.com/38745074/109536421-8e77ac00-7a72-11eb-9de4-8f18453d2450.jpg)
