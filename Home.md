@@ -42,10 +42,10 @@ Project is working successfully
 **SECTION 4:** **YouTube URL** - 
 This Youtube video covers all the below points : https://youtu.be/gJIRsIpsCn8
 
-shows setup of EC2 instance with Ruby on Rails using docker.
-shows setup of EC2 instance with PhotoSite files on S3 bucket.
-shows AWS console where we deploy EC2 instance URL to AWS console where deploy EC2 instance
-Browser bringing up PhotoSite's  2 urls now deployed on AWS and working : 
+1) show setup of EC2 instance with Ruby on Rails 
+2) show setup of EC2 instance with PhotoSite files on S3 
+3) show AWS console where deploy EC2 instance 
+4) show in browser bringing up PhotoSite 2 urls now deployed on AWS and working
 
 **SECTION 5** : **Special ISSUE 1**
 URL showing solution: https://github.com/arunampalli/PhotoSite/wiki/Special-Issue-1
