@@ -1,9 +1,11 @@
 Follow below steps to push image to docker hub. Give these commands in rubymine ide-PhotoSite project's terminal: https://youtu.be/suCCvnSDsaU
 
 1. Creating and running and pushing image:
-docker build -t arunasukrutha/photosite:photositeapp1 .
-docker run arunasukrutha/photosite:photositeapp1
-docker push arunasukrutha/photosite:photositeapp1
+  * docker build -t arunasukrutha/photosite:photositeapp1 .
+
+  * docker run arunasukrutha/photosite:photositeapp1
+
+  * docker push arunasukrutha/photosite:photositeapp1
 ![docker build](https://user-images.githubusercontent.com/38745074/108974349-3be55c80-763a-11eb-9860-0fdcc4fc5c9d.png)
 2. Build and run the image
 docker-compose build
