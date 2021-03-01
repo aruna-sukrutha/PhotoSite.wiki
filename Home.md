@@ -28,9 +28,8 @@ Creating a Docker Conatiner: https://github.com/arunampalli/PhotoSite/wiki/Deplo
 Youtube link for docker container creation : https://youtu.be/suCCvnSDsaU
 
 
-**SECTION 2** : **Demonstration of Application working**  
+**SECTION 2** : **Demonstration of Application working -Successfully deployed via Docker & runs**  
 
-Successfully deployed via Docker & runs
 URL showing Deploying photosite as a docker container: https://github.com/arunampalli/PhotoSite/wiki/Deploying-PhotoSite-Application-to-Docker-Hub-as-a-Container
 
 Screenshots of Photosite Application : https://github.com/arunampalli/PhotoSite/wiki/PhotoSite-Application-Screenshots-from-AWS-EC2
