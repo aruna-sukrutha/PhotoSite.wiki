@@ -23,7 +23,8 @@ https://youtu.be/YdOjNL2DnnU
 
 URL showing launch of EC2 instance: https://github.com/arunampalli/PhotoSite/wiki/AWS-EC2-instance-launching
 
-Creating a Docker Image locally: https://github.com/arunampalli/PhotoSite/wiki/Deploying-PhotoSite-Application-to-Docker-Hub-as-a-Container 
+Creating a Docker Conatiner: https://github.com/arunampalli/PhotoSite/wiki/Deploying-PhotoSite-Application-to-Docker-Hub-as-a-Container 
+
 Youtube link for docker container creation : https://youtu.be/suCCvnSDsaU
 
 
