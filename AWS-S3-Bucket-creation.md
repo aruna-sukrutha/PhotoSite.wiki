@@ -12,7 +12,6 @@ AWS S3 Bucket creation :  https://youtu.be/YdOjNL2DnnU
 ![Screenshot (63)](https://user-images.githubusercontent.com/38745074/108972946-aeedd380-7638-11eb-8504-27bf2af30984.png)
 7. Click on policy generator and then choose "S3 bucket policy", * for principal ,get object,put object, give bucket arn (append /*) and then click on "Add Statement and "Generate Policy".
 ![Screenshot (64)](https://user-images.githubusercontent.com/38745074/108972948-af866a00-7638-11eb-84ba-561c3e624d17.png)
-g)
 
 ![Screenshot (65)](https://user-images.githubusercontent.com/38745074/108972950-b01f0080-7638-11eb-94ea-62e8224993d3.png)
 
