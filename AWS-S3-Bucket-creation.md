@@ -1,6 +1,7 @@
 AWS S3 Bucket creation :  https://youtu.be/YdOjNL2DnnU
 1. In AWS Management console, got to S3 under storage services.
-2. Click on "Create bucket".
+2. Click on "Create bucket" and give a unique bucket name.
+![Screenshot (90)](https://user-images.githubusercontent.com/38745074/109535770-c8947e00-7a71-11eb-9c88-878f441ece4f.png)
 3. Deselect "Block all public access" and click on create bucket.
 ![Screenshot (60)](https://user-images.githubusercontent.com/38745074/108972936-abf2e300-7638-11eb-804a-a30db190cdae.pn
 4. Click on "Upload"->"Add files" and select images on system to be uploaded.
