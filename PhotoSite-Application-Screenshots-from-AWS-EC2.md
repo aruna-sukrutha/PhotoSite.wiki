@@ -1,7 +1,12 @@
 Screenshots of PhotoSite Application from EC2:
+
+After running commands in EC2 instance PhotoSite project is running successfully(via docker):
+![running on ec2](https://user-images.githubusercontent.com/38745074/109541070-35127b80-7a78-11eb-8242-e05465dbbbac.png)
+
+
 1. Web page 'user/index' displaying the list of all users:
 ![Screenshot (75)](https://user-images.githubusercontent.com/38745074/108975080-f4ab9b80-763a-11eb-9390-5fa96c7fdaad.png)
-2. Based on the selection ,we navigate to the photo page which shows the comments and who posted those comments,date and who created that photo which is: "photo/index/id"
+2. Based on the selection ,we navigate to the photo page which shows the comments and who posted those comments, date and who created that photo which is: "photo/index/id"
 
 User-1:
 ![Screenshot (76)](https://user-images.githubusercontent.com/38745074/108975084-f5443200-763a-11eb-83b2-b165aebccb9e.png)
